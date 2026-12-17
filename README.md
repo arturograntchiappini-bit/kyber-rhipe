@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/license-MIT-D91E36?style=flat-square&labelColor=0A0A0B" alt="License: MIT">
+  <img src="https://img.shields.io/badge/license-MIT%20%7C%20Apache--2.0-D91E36?style=flat-square&labelColor=0A0A0B" alt="License: MIT (docs), Apache 2.0 (weights)">
   <img src="https://img.shields.io/badge/params-0.6B-7A0E22?style=flat-square&labelColor=0A0A0B" alt="Parameters: 0.6B">
   <img src="https://img.shields.io/badge/GGUF-Q4__K__M%20%7C%20Q8__0-D91E36?style=flat-square&labelColor=0A0A0B" alt="GGUF: Q4_K_M, Q8_0">
   <img src="https://img.shields.io/badge/runs%20on-CPU%20%C2%B7%20llama.cpp-7A0E22?style=flat-square&labelColor=0A0A0B" alt="Runs on CPU with llama.cpp">
@@ -93,7 +93,19 @@ llama-server -m kyber-rhipe-0.6b-v3-Q4_K_M.gguf -c 2048 -t 8 -np 1 -ngl 0
 | Execution gate | p1 ≥ 0.90, margin ≥ 0.15 |
 
 The full machine-readable contract is in [`manifest.json`](manifest.json).
-The GGUF weights are not part of this repository and are distributed separately.
+## Download
+
+The GGUF weights are attached to the [`v3` release](https://github.com/arturograntchiappini-bit/kyber-rhipe/releases/tag/v3).
+
+| File | Size | SHA-256 |
+|---|---|---|
+| [`kyber-rhipe-0.6b-v3-Q4_K_M.gguf`](https://github.com/arturograntchiappini-bit/kyber-rhipe/releases/download/v3/kyber-rhipe-0.6b-v3-Q4_K_M.gguf) (recommended) | 378.33 MiB | `8ccfd5acc374ba7609697c0f5df14fa91714d279bddb499e2a17084492d1a9e3` |
+| [`kyber-rhipe-0.6b-v3-Q8_0.gguf`](https://github.com/arturograntchiappini-bit/kyber-rhipe/releases/download/v3/kyber-rhipe-0.6b-v3-Q8_0.gguf) | 609.83 MiB | `bdf344bbabd2f39ddfee5a61efa3e3549cad8e68b5452a609439b64b129a7512` |
+
+```sh
+curl -LO https://github.com/arturograntchiappini-bit/kyber-rhipe/releases/download/v3/kyber-rhipe-0.6b-v3-Q4_K_M.gguf
+curl -LO https://github.com/arturograntchiappini-bit/kyber-rhipe/releases/download/v3/SHA256SUMS && sha256sum -c --ignore-missing SHA256SUMS
+```
 
 ## Training
 
@@ -198,4 +210,4 @@ Release gates:
 
 ## License
 
-[MIT](LICENSE). The weights derive from `Qwen/Qwen3-0.6B`, whose own license also applies to them.
+Documentation, manifest and logo: [MIT](LICENSE). Model weights: [Apache 2.0](LICENSE-WEIGHTS), as a derivative of `Qwen/Qwen3-0.6B` (Apache 2.0); see [NOTICE](NOTICE).

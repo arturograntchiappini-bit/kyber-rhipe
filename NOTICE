@@ -1,0 +1,13 @@
+kyber-rhipe 0.6B v3 — model weights
+
+The GGUF weights published in the GitHub release "v3" of this repository are a
+derivative work of Qwen3-0.6B (https://huggingface.co/Qwen/Qwen3-0.6B),
+Copyright (c) Alibaba Cloud, licensed under the Apache License, Version 2.0.
+
+Changes made: fine-tuned by knowledge distillation from a fine-tuned
+Qwen3-4B teacher on a UI-decision task, then converted to GGUF and quantized
+to Q4_K_M and Q8_0.
+
+The weights are distributed under the Apache License, Version 2.0
+(see LICENSE-WEIGHTS). The documentation and metadata in this repository
+(README, manifest, logo) are distributed under the MIT License (see LICENSE).
