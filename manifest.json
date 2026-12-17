@@ -1,0 +1,83 @@
+{
+  "model_name": "kyber-rhipe-0.6b-v3",
+  "family": "kyber",
+  "line": "kyber-rhipe",
+  "version": "0.6b-v3",
+  "base_model": "Qwen/Qwen3-0.6B",
+  "teacher_model": "Qwen/Qwen3-4B",
+  "prompt_contract_version": "v3",
+  "system_prefix": "SYS: Pick ONE option letter (A-P) for the next safe UI step. Choose GOAL_ALREADY_DONE if already completed; under step=navigate pick the best reversible door or scroll; choose ESCALATE_TO_SYSTEM2 if missing, disabled, busy, modal-blocked, ambiguous, destructive, auth-gated, or visual-only.",
+  "option_letters": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P"
+  ],
+  "option_token_ids": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "sentinels": {
+    "escalate": "ESCALATE_TO_SYSTEM2",
+    "done": "GOAL_ALREADY_DONE"
+  },
+  "supported_step_types": [
+    "action",
+    "route_area",
+    "route_node",
+    "confirm",
+    "navigate"
+  ],
+  "llama_cpp_recommended_args": {
+    "quant": "Q4_K_M",
+    "context_size": 2048,
+    "threads": 8,
+    "slots": 1,
+    "n_predict": 1,
+    "temperature": 0.0,
+    "n_probs": 64,
+    "cache_prompt": true,
+    "token_matching": "strict_token_id_32_to_47"
+  },
+  "calibration": {
+    "temperature_scaling_T_star": 2.0673,
+    "ece_before": 0.0647,
+    "ece_after": 0.0404,
+    "recommended_gate": {
+      "p1_min": 0.9,
+      "margin_min": 0.15
+    }
+  },
+  "artifacts": {
+    "q4_k_m_gguf": "kyber-rhipe-0.6b-v3-Q4_K_M.gguf",
+    "q4_k_m_mb": 378.33,
+    "q8_0_gguf": "kyber-rhipe-0.6b-v3-Q8_0.gguf",
+    "q8_0_mb": 609.83
+  }
+}

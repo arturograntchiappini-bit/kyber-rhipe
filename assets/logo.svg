@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Kyber Rhipe">
+  <rect width="512" height="512" fill="#0A0A0B" />
+  <g>
+    <path fill="#FFFFFF" d="M 116 286 L 116 164 L 164 116 L 286 116 L 250 152 L 179 152 L 152 179 L 152 250 Z" />
+    <path fill="#FFFFFF" d="M 396 226 L 396 348 L 348 396 L 226 396 L 262 360 L 333 360 L 360 333 L 360 262 Z" />
+    <path fill="#7A0E22" d="M 116 396 L 236 256 L 236 255 L 276 255 L 276 256 L 316 256 Z" />
+    <path fill="#D91E36" d="M 396 116 L 196 256 L 276 256 Z" />
+  </g>
+</svg>
